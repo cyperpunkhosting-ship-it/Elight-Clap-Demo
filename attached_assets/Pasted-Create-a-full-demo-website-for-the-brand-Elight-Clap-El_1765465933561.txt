@@ -1,0 +1,183 @@
+Create a full demo website for the brand “Elight Clap”.
+Elight Clap is an online home-services marketplace similar to UrbanCompany, offering doorstep services like salon, grooming, cleaning, repairs, and more.
+Follow the design system, layout flow, and UI patterns similar to UrbanCompany’s Bangalore landing page, but keep the brand identity original and modern.
+
+🎨 Branding Guidelines
+
+Brand Name: Elight Clap
+
+Style: Clean, premium, modern, customer-friendly
+
+Primary Color Palette: White-dominant, with soft neutrals and bold accents
+
+Logo Placement: Top-left in navbar
+
+Typography: Modern sans-serif with strong visual hierarchy
+
+Imagery: Realistic service photos, clean category tiles
+
+📐 Page Structure to Generate (Exactly Like UrbanCompany Layout)
+1. Header / Navbar
+
+Elight Clap logo (top-left)
+
+Location selector (default: Bangalore)
+
+Search bar for services
+
+Login / Signup buttons
+
+Hamburger menu for mobile
+
+2. Hero Section
+
+Create a large, clean hero block with:
+
+Headline: “Home Services at Your Doorstep”
+
+Sub-headline: “Book trusted professionals across Bangalore”
+
+Search input (“What are you looking for?”)
+
+Service category tiles (grid layout) such as:
+
+Salon for Women
+
+Salon & Massage for Men
+
+Cleaning & Pest Control
+
+Electrician, Plumber & Carpenter
+
+AC & Appliance Repair
+
+Home Painting & Renovation
+
+Each tile uses:
+
+Square/rounded images
+
+Bold title
+
+Subtle shadow
+
+3. Trust Indicators
+
+Add a high-credibility bar with:
+
+⭐ 4.8/5 Average Rating
+
+👥 10M+ Customers Served
+
+🔧 Verified & Background-Checked Professionals
+
+4. Offers / Deals Section
+
+Horizontal scroll / carousel:
+
+Discount deals (bathroom cleaning, salon packages, AC service)
+
+Seasonal offers
+
+Festive sale banners
+Use bright visuals but keep white as dominant background.
+
+5. Service Listing Sections (Card Layout)
+
+Generate multiple blocks, similar to UrbanCompany:
+
+“New & Popular”
+
+Card grid with:
+
+Service image
+
+Title
+
+Rating ★
+
+Price starting ₹XYZ
+
+“Book Now” CTA
+
+“Most Booked in Bangalore”
+
+Same card layout with:
+
+Top trending services
+
+Daily household essentials
+
+Category-Specific Blocks
+
+Salon for Women
+
+Salon for Men
+
+Home Cleaning Essentials
+
+Appliance Repair & Service
+
+Home Repairs & Installation
+
+Spa & Massage for Men
+Each block should contain 4–10 service cards.
+
+6. Why Choose Elight Clap (USP Section)
+
+Create a trust-building section:
+
+Certified Professionals
+
+Upfront Pricing
+
+On-time Service Guarantee
+
+24/7 Support
+
+High-Quality Tools & Products
+
+Icon + title + short text.
+
+7. Footer
+
+Structured footer with:
+
+About Elight Clap
+
+Careers
+
+Become a Professional
+
+Terms & Policies
+
+Help & Support
+
+App Download links (Play Store / App Store style placeholders)
+
+⚙️ Technical Output Requirements (if generating code)
+
+Use responsive grid layouts
+
+Use lightweight card components
+
+Minimal animations
+
+Mobile-first design
+
+Clean CSS with modern spacing
+
+🧾 Content Writing Tone
+
+Friendly
+
+Professional
+
+Trust-building
+
+Clear & SEO-optimized
+
+🎯 Final Instruction
+
+Generate the complete homepage of Elight Clap with all sections, text, images, placeholder assets, and UI layout as described above — structured and styled similar to UrbanCompany but original and branded for Elight Clap.
+Make it look like a real, polished, production-ready website demo.
